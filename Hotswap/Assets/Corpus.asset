@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b06154b78c054878adb30baa1c5a911, type: 3}
+  m_Name: Corpus
+  m_EditorClassIdentifier: 
+  entries:
+  - id:
+      guidLow: 5333196458738545317
+      guidHigh: 14851965115395390853
+    value: This is the default language in the UGUI Text Box.
+    comment: UGUI Text Box
+    formatted: 0
+  - id:
+      guidLow: 5492588514133959560
+      guidHigh: 13151843664720113572
+    value: This is the default language in the UI Toolkit Text Box.
+    comment: UI Toolkit Text Box
+    formatted: 0
+  - id:
+      guidLow: 4687995196649430732
+      guidHigh: 763425508731832504
+    value: Language
+    comment: Language Label
+    formatted: 0
+  - id:
+      guidLow: 4864826308425559209
+      guidHigh: 16008508395814939822
+    value: This is another text box in the default language.
+    comment: 
+    formatted: 0

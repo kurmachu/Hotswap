@@ -1,0 +1,30 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Packages/com.azuresoftworks.hotswap/Editor/Editor%20Window/HotswapTranslationEditorWindow.uss?fileID=7433441132597879392&amp;guid=61eb2fb6a520840cc8be0f78d4c94e9d&amp;type=3#HotswapTranslationEditorWindow" />
+    <uie:Toolbar>
+        <uie:ToolbarButton text="Settings" name="hotswap-settings-button" tooltip="Hotswap Project Settings" style="flex-shrink: 0;" />
+        <uie:ToolbarSearchField name="search-field" />
+        <ui:VisualElement class="unity-toolbar-button toolbar-divider" />
+        <uie:ObjectField label="Translation" type="Hotswap.HotswapCanon, AzureSoftworks.Hotswap.Runtime" allow-scene-objects="false" name="translation-object-field" style="flex-shrink: 2;" />
+        <ui:Button text="New..." name="new-translation-button" style="margin-left: 0;" />
+        <ui:VisualElement class="unity-toolbar-button toolbar-divider" />
+        <uie:ToolbarButton text="New..." style="display: none;" />
+        <uie:ToolbarButton text="Save&#10;" name="save-button" enabled="false" style="flex-shrink: 0;" />
+        <uie:ToolbarButton text="Sync All" name="sync-all-button" tooltip="Update Original Text and Comments in all translation files for external editing." style="flex-shrink: 0;" />
+        <ui:VisualElement style="flex-grow: 1;" />
+        <ui:Label text="Please wait..." name="status-text" style="-unity-text-align: middle-left; margin-right: 5px; flex-shrink: 1;" />
+    </uie:Toolbar>
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:TabView name="main-tab-view" style="flex-grow: 1;">
+            <ui:Tab label="Strings" name="main-strings-tab" style="flex-grow: 1;">
+                <ui:MultiColumnListView name="main-list" reorder-mode="Animated" show-border="true" reorderable="true" show-add-remove-footer="true" fixed-item-height="100" show-alternating-row-backgrounds="All" horizontal-scrolling="true" style="flex-grow: 1;" />
+            </ui:Tab>
+            <ui:Tab label="Unused" name="unused-strings-tab">
+                <ui:HelpBox text="These strings are translated in this translation file but do not exist in your current Corpus." message-type="Info" style="margin-left: 5px; margin-right: 5px; margin-top: 5px;" />
+                <ui:VisualElement style="flex-direction: row; margin-left: 2px; margin-right: 2px;">
+                    <ui:Button text="Remove all" name="remove-all-unused-strings-button" />
+                </ui:VisualElement>
+                <ui:MultiColumnListView name="unused-strings-list" allow-add="false" show-border="true" show-add-remove-footer="true" horizontal-scrolling="true" selection-type="Multiple" fixed-item-height="100" show-alternating-row-backgrounds="All" style="flex-grow: 1;" />
+            </ui:Tab>
+        </ui:TabView>
+    </ui:VisualElement>
+</ui:UXML>

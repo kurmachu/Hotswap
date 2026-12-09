@@ -1,0 +1,10 @@
+<UXML xmlns="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <HelpBox message-type="Warning">
+        <VisualElement>
+            <Label text="Whoops!" style="font-size: 24px; margin-top: 4px;" />
+            <Label text="You must&apos;ve had an editor build fail. When building your project, Hotswap creates some temporary assets which are loaded at runtime. If a build fails, Hotswap doesn&apos;t get a chance to clean them up." style="white-space: normal;" />
+            <Label />
+            <Button text="Clean up temporary Hotswap assets now" name="the-button" style="min-height: 50px; margin-bottom: 5px;" />
+        </VisualElement>
+    </HelpBox>
+</UXML>

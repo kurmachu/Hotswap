@@ -1,0 +1,27 @@
+#base > * {
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+.is-unset .hide-when-unset {
+	display: none;
+}
+.show-when-not-found {
+	display: none;
+}
+.is-not-found .show-when-not-found {
+	display: flex;
+}
+
+#guid .unity-text-element {
+	overflow: hidden;
+	/* -unity-text-align: middle-right; */
+	text-overflow: ellipsis;
+	-unity-text-overflow-position: middle; 
+	max-width: 100%;
+	/* min-width: 0px; */
+}
+
+#comment {
+	min-height: 100px;
+}

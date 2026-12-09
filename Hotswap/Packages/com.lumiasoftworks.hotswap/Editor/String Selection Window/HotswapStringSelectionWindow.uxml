@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Packages/com.azuresoftworks.hotswap/Editor/String%20Selection%20Window/HotswapStringSelectionWindow.uss?fileID=7433441132597879392&amp;guid=addf5388967ba468c8dd01f7ae92b3a9&amp;type=3#HotswapStringSelectionWindow" />
+    <uie:Toolbar>
+        <uie:ToolbarSearchField name="search-bar" />
+        <ui:VisualElement class="toolbar-divider unity-toolbar-button" />
+        <ui:Toggle label="All" name="all-strings-toggle" value="true" enabled="false" />
+    </uie:Toolbar>
+    <ui:MultiColumnListView name="results-list" virtualization-method="DynamicHeight" show-alternating-row-backgrounds="All" />
+</ui:UXML>

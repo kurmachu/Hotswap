@@ -1,0 +1,17 @@
+{
+    "name": "LumiaSoftworks.Hotswap.Mixed",
+    "rootNamespace": "",
+    "references": [
+        "GUID:dcdfb0f85dcc047fd9f79623e93e6daa",
+        "GUID:85ff59c2eb5704e4f9bcc8b8de966d2e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

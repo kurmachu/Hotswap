@@ -1,0 +1,7 @@
+.action-button-primary {
+    min-height: 50px;
+}
+
+.action-button-secondary {
+    min-height: 30px;
+}

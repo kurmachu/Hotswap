@@ -1,0 +1,12 @@
+{
+	"name": "com.azuresoftworks.hotswap",
+	"version": "0.0.1",
+	"displayName": "Hotswap",
+	"description": "The world's best localization system if you ignore all of the ones that exist including Unity's built in localization.",
+	"unity": "6000.0",
+	"author": {
+		"name": "Carmel Kurland",
+		"email": "ckurland@uwo.ca",
+		"url": "https://carmelkurland.com"
+	}
+}

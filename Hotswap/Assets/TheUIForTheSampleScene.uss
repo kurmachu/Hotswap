@@ -1,0 +1,7 @@
+.unity-base-popup-field__input {
+    color: rgb(0, 0, 0);
+}
+
+#Language .unity-base-field__label {
+    color: rgb(255, 255, 255);
+}

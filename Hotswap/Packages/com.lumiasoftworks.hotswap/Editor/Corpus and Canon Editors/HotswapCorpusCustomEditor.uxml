@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Packages/com.azuresoftworks.hotswap/Editor/Corpus%20and%20Canon%20Editors/TemporaryEditorsShared.uss?fileID=7433441132597879392&amp;guid=8817879ae98fd41229a26d5e76df5592&amp;type=3#TemporaryEditorsShared" />
+    <ui:HelpBox text="This is a Corpus, it&apos;s where Hotswap keeps all of the strings in your application. You can edit whichever Corpus is default with the Strings and Translations editor." message-type="Info" />
+    <ui:Button text="Edit in Strings and Translations&#10;" name="open-editor-button" class="action-button-primary" />
+    <ui:Button text="Open Hotswap Settings" name="open-settings-button" class="action-button-secondary" />
+    <ui:HelpBox text="This Inspector is currently unfinished and is missing functionality." message-type="Warning" />
+</ui:UXML>

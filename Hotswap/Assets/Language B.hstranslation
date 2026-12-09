@@ -1,0 +1,32 @@
+{
+    "entries": [
+        {
+            "id": "387b72a5-51ec-4a03-85bd-a25795c71cce",
+            "originalText": "This is the default language in the UGUI Text Box.",
+            "translation": "Language B is currently being used in the UGUI Text Box.",
+            "comment": "UGUI Text Box",
+            "formatted": false
+        },
+        {
+            "id": "12586388-9827-4c39-a42f-1db121bc84b6",
+            "originalText": "This is the default language in the UI Toolkit Text Box.",
+            "translation": "Language B is currently being used in the UI Toolkit Text Box.",
+            "comment": "UI Toolkit Text Box",
+            "formatted": false
+        },
+        {
+            "id": "1506decc-1acb-410f-b8c8-6e94743b980a",
+            "originalText": "Language",
+            "translation": "Dialect",
+            "comment": "Language Label",
+            "formatted": false
+        },
+        {
+            "id": "a7ae2ca9-55c0-4383-ae6c-68bc91a529de",
+            "originalText": "This is another text box in the default language.",
+            "translation": "This is another text box in which Language B is being used.",
+            "comment": "",
+            "formatted": false
+        }
+    ]
+}
