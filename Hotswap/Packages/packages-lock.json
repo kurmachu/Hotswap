@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "com.azuresoftworks.hotswap": {
+    "com.lumiasoftworks.hotswap": {
       "version": "file:com.lumiasoftworks.hotswap",
       "depth": 0,
       "source": "embedded",

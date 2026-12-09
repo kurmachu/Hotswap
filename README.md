@@ -7,6 +7,11 @@ Hotswap is a localization system for Unity 6.0 that allows you to create, track,
 
 Hotswap stores the original text of strings and their metadata in a single project-wide [Corpus](#corpus-scriptableobject) asset. Translations are imported from a JSON format as [Canon](#canon-scriptableobject) assets. You access translated strings in your MonoBehaviors and VisualElements with a combination of serialized `TranslatedString`s and `IHotswapStringsChangedHandler`. Hotswap also provides an editor window to manage strings and translations.
 
+## License
+The code and example project of Hotswap is licensed under the [MIT license](LICENSE.txt).  
+The icon assets used in this project are licensed under [Creative Commons Attribution-NonCommercial 4.0 International](Hotswap/Packages/com.lumiasoftworks.hotswap/Editor/Icons/LICENSE.txt).
+
+
 ## Using Hotswap
 
 Hotswap is an [Embedded Unity Package](https://docs.unity3d.com/6000.0/Documentation/Manual/upm-embed.html), which means it resides in `Packages/com.lumiasoftworks.hotswap/`. This folder can be copied into any Unity project's Packages folder to use Hotswap in that project.
